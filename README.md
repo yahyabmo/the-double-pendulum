@@ -132,3 +132,7 @@ The site runs locally. On every push, `.github/workflows/ci.yml` runs the tests 
 - [ ] **Phase 3.** GPU flip-time fractal map with zoom and click-to-launch.
 - [ ] **Phase 4.** N-link chains, share-by-URL, GIF/video export, equations drawer.
 - [ ] **Phase 5.** Balance game, swing-up autopilot, sonification, 3D spherical pendulum.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
